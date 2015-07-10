@@ -10,4 +10,4 @@ Howtos
 Design
 ======
 
-1. [SVG or Canvas or WebGL]
+1. [SVG or Canvas or WebGL](SVG or Canvas or WebGL)
