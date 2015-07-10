@@ -43,6 +43,8 @@ Please see [https://github.com/dryade/georuby-ext](https://github.com/dryade/geo
 
 Install georuby-ext and rgeo for Ruby
 =====================================
+NEED UPDATE BECAUSE WE MIGRATED FROM georuby-ext TO rgeo-shapefile / rgeo-geojson.
+
 It should look like this:
 ```
 $ gem install georuby-ext
@@ -83,6 +85,8 @@ Successfully installed georuby-ext-0.0.5
 
 Check if everything is OK (optional)
 ====================================
+NEED UPDATE BECAUSE WE MIGRATED FROM georuby-ext TO rgeo-shapefile / rgeo-geojson.
+
 ```
 $ irb
 irb(main):001:0> require 'georuby'
